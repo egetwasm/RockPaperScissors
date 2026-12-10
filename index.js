@@ -4,7 +4,7 @@ function getComputerChoice() {
     return options[randomindex];
 }
 
-function getPlayerChoice() {
+function getPlayerChoice(choice) {
     const options = ["Rock", "Paper", "Scissors"];
     if (options.includes(choice)) {
         return choice;
