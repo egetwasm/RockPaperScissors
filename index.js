@@ -9,7 +9,6 @@ function getPlayerChoice(choice) {
     if (options.includes(choice)) {
         return choice;
     }
-    return null;
 }
 
 function playGame(buttonValue) {
@@ -18,4 +17,24 @@ function playGame(buttonValue) {
 
     console.log("Player chose:" , playerChoice)
     console.log("CPU chose:", computerChoice)
+}
+
+playerScore = 0
+computerScore = 0
+
+function playRound(playerChoice, computerChoice) {
+    if (playerChoice === computerChoice) {
+        console.log("It's a tie!");
+    } else if (
+        (playerChoice === "Rock" && computerChoice === "Scissors") ||
+        (playerChoice === "Paper" && computerChoice === "Rock") ||
+        (playerChoice === "Scissors" && computerChoice === "Paper")
+    ) {
+        playerScore++;
+        console.log("You win!");
+    } else {
+        computerScore++;
+        console.log("CPU wins!")
+    }
+    console.log(`Score — Player: ${humanScore} | CPU: ${computerScore}`);
 }
