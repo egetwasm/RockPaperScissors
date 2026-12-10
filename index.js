@@ -5,6 +5,17 @@ function getComputerChoice() {
 }
 
 function getPlayerChoice() {
-    prompt("Rock, Paper, or Scissors")
+    const options = ["Rock", "Paper", "Scissors"];
+    if (options.includes(choice)) {
+        return choice;
+    }
+    return null;
 }
-console.log(getComputerChoice())
+
+function playGame(buttonValue) {
+    const playerChoice = getPlayerChoice(buttonValue);
+    const computerChoice = getComputerChoice();
+
+    console.log("Player chose:" , playerChoice)
+    console.log("CPU chose:", computerChoice)
+}
